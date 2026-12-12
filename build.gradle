@@ -12,7 +12,7 @@ plugins {
     id "com.google.cloud.tools.jib" version "3.2.1" apply false
     id "com.avast.gradle.docker-compose" version "0.17.21" apply false
     id "com.diffplug.spotless" version "${spotlessVersion}"
-    id "com.github.ben-manes.versions" version "0.50.0" apply false
+    id "com.github.ben-manes.versions" version "0.67.0" apply false
     id "jacoco"
 }
 
